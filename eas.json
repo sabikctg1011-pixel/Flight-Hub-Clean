@@ -4,10 +4,16 @@
   },
   "build": {
     "preview": {
+      "node": "20.19.2",
       "android": {
         "buildType": "apk"
       }
     },
-    "production": {}
+    "production": {
+      "node": "20.19.2",
+      "android": {
+        "buildType": "apk"
+      }
+    }
   }
 }
