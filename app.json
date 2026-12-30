@@ -4,17 +4,20 @@
     "slug": "flight-hub",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./icon.png",
     "userInterfaceStyle": "dark",
     "assetBundlePatterns": [
       "**/*"
     ],
-    "sdkVersion": "52.0.0",
     "platforms": [
-      "ios",
       "android"
     ],
     "android": {
-      "package": "com.sabikctg.flighthub"
+      "package": "com.sabikctg.flighthub",
+      "adaptiveIcon": {
+        "foregroundImage": "./icon.png",
+        "backgroundColor": "#0B1220"
+      }
     },
     "extra": {
       "eas": {
